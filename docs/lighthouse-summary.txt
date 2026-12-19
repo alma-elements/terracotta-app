@@ -1,0 +1,7 @@
+/                              performance=99 accessibility=100 best-practices=96 seo=91 | LCP 0.8 s | CLS 0.008 | TBT 120 ms | FCP 0.8 s
+/workshops/                    performance=95 accessibility=100 best-practices=96 seo=100 | LCP 0.8 s | CLS 0.096 | TBT 180 ms | FCP 0.8 s
+/workshops/pottery-workshop/   performance=99 accessibility=100 best-practices=96 seo=100 | LCP 0.8 s | CLS 0.006 | TBT 130 ms | FCP 0.8 s
+/calendar/                     performance=100 accessibility=100 best-practices=100 seo=100 | LCP 0.8 s | CLS 0.009 | TBT 80 ms | FCP 0.8 s
+/book/pottery-workshop/        performance=97 accessibility=100 best-practices=96 seo=63 | LCP 0.8 s | CLS 0.027 | TBT 200 ms | FCP 0.8 s
+/open-studio/                  performance=96 accessibility=100 best-practices=96 seo=100 | LCP 0.8 s | CLS 0.053 | TBT 230 ms | FCP 0.8 s
+/shop/                         performance=100 accessibility=100 best-practices=96 seo=100 | LCP 0.8 s | CLS 0.022 | TBT 90 ms | FCP 0.8 s

@@ -1,0 +1,1087 @@
+{
+ "capturedAt": "2026-12-18",
+ "source": "https://www.terracottavenao.com/workshops + /service-page/<slug> + /art-surf",
+ "services": [
+  {
+   "name": "Pottery Workshop",
+   "wixSlug": "pottery-workshop",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/pottery-workshop",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/pottery-workshop",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 55,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 90,
+   "durationLabel": null,
+   "teachingLanguage": "es",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 8,
+   "verify": []
+  },
+  {
+   "name": "Natural Soaps",
+   "wixSlug": "natural-soaps",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/natural-soaps",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/natural-soaps",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 35,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "16+ years",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 7,
+   "verify": []
+  },
+  {
+   "name": "Candle Crafting",
+   "wixSlug": "candle-crafting",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/candle-crafting",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/candle-crafting",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 35,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 6,
+   "verify": []
+  },
+  {
+   "name": "Ceramic Handbuilding",
+   "wixSlug": "ceramic-handbuilding-6",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/ceramic-handbuilding-6",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/ceramic-handbuilding-6",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 40,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 6,
+   "verify": [
+    "Pickup time shown as both 10–14 and 7–14 days on the service page."
+   ]
+  },
+  {
+   "name": "DIY Ceramic Cup",
+   "wixSlug": "diy-ceramic-cup",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/diy-ceramic-cup",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/diy-ceramic-cup",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 40,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 5,
+   "verify": [
+    "Pickup time shown as both 10–14 and 7–14 days on the service page."
+   ]
+  },
+  {
+   "name": "DYI Ceramic Bowl",
+   "wixSlug": "dyi-ceramic-bowl",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/dyi-ceramic-bowl",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/dyi-ceramic-bowl",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 40,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 5,
+   "verify": [
+    "Name spelled 'DYI' on the website (kept as published).",
+    "Pickup shown as 10–14 and 7–14 days."
+   ]
+  },
+  {
+   "name": "The Art of Glazing",
+   "wixSlug": "the-art-of-glazing",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/the-art-of-glazing",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/the-art-of-glazing",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 55,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 90,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3
+   },
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Cancellation section has no terms on the service page."
+   ]
+  },
+  {
+   "name": "Nature Painting Workshop",
+   "wixSlug": "nature-painting-workshop",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/nature-painting-workshop",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/nature-painting-workshop",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 35,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 90,
+   "durationLabel": null,
+   "teachingLanguage": "es",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 0,
+   "verify": [
+    "No photo on the service page — app uses a studio photo placeholder."
+   ]
+  },
+  {
+   "name": "Canvas Art Workshop",
+   "wixSlug": "canvas-art-workshop",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/canvas-art-workshop",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/canvas-art-workshop",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 35,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 120,
+   "durationLabel": null,
+   "teachingLanguage": "es",
+   "ages": "Adults and kids",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 0,
+   "verify": [
+    "No photo on the service page."
+   ]
+  },
+  {
+   "name": "Coffee Painting Workshop",
+   "wixSlug": "coffee-painting-workshop",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/coffee-painting-workshop",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/coffee-painting-workshop",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 30,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "es",
+   "ages": "Adults and kids",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 0,
+   "verify": [
+    "Header says 1 hr but the 'included' list says a 2-hour session.",
+    "No photo on the service page."
+   ]
+  },
+  {
+   "name": "Macramé Wallhanger",
+   "wixSlug": "macramé-wallhanger",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/macramé-wallhanger",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/macramé-wallhanger",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 35,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 5,
+   "verify": []
+  },
+  {
+   "name": "Macramé Planthanger",
+   "wixSlug": "macramé-planthanger",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/macramé-planthanger",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/macramé-planthanger",
+   "category": "daily",
+   "kids": false,
+   "price": {
+    "amount": 35,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 4,
+   "verify": []
+  },
+  {
+   "name": "Ceramic Kids",
+   "wixSlug": "ceramic-kids-1",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/ceramic-kids-1",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/ceramic-kids-1",
+   "category": "daily",
+   "kids": true,
+   "price": {
+    "amount": 15,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": [
+    {
+     "weekday": 0,
+     "time": "11:00",
+     "note": {
+      "en": "Alternates weekly with Botanic Kids",
+      "es": "Alterna cada semana con Botanic Kids"
+     }
+    }
+   ],
+   "photos": 5,
+   "verify": [
+    "Age range not stated.",
+    "Which Sundays are ceramic vs botanic is not published."
+   ]
+  },
+  {
+   "name": "Botanic Kids",
+   "wixSlug": "botanic-kids-5",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/botanic-kids-5",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/botanic-kids-5",
+   "category": "daily",
+   "kids": true,
+   "price": {
+    "amount": 15,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": [
+    {
+     "weekday": 0,
+     "time": "11:00",
+     "note": {
+      "en": "Alternates weekly with Ceramic Kids",
+      "es": "Alterna cada semana con Ceramic Kids"
+     }
+    }
+   ],
+   "photos": 5,
+   "verify": [
+    "Age range not stated."
+   ]
+  },
+  {
+   "name": "Canvas Painting Workshop",
+   "wixSlug": "canvas-painting-workshop",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/canvas-painting-workshop",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/canvas-painting-workshop",
+   "category": "daily",
+   "kids": true,
+   "price": {
+    "amount": 30,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 90,
+   "durationLabel": null,
+   "teachingLanguage": "es",
+   "ages": "Kids and teens",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Workshops list shows 1 hr; service page shows 1.5 hours."
+   ]
+  },
+  {
+   "name": "Kids Drawing Workshop",
+   "wixSlug": "kids-drawing-workshop",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/kids-drawing-workshop",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/kids-drawing-workshop",
+   "category": "daily",
+   "kids": true,
+   "price": {
+    "amount": 20,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "es",
+   "ages": "Kids and teens",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 0,
+   "verify": [
+    "No photo on the service page."
+   ]
+  },
+  {
+   "name": "Ceramic Small Kids (2 to 4 years)",
+   "wixSlug": "ceramic-small-kids-2-to-4-years",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/ceramic-small-kids-2-to-4-years",
+   "bookingUrl": null,
+   "category": "daily",
+   "kids": true,
+   "price": {
+    "amount": 15,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "2–4 years · an adult joins the child",
+   "bookingMethod": "unavailable",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": [
+    {
+     "weekday": 0,
+     "time": "09:30"
+    }
+   ],
+   "photos": 2,
+   "verify": [
+    "Tagline written for the app (no tagline on the page)."
+   ]
+  },
+  {
+   "name": "Botanic Small Kids (2 - 4 years)",
+   "wixSlug": "botanic-small-kids-2-4-years",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/botanic-small-kids-2-4-years",
+   "bookingUrl": null,
+   "category": "daily",
+   "kids": true,
+   "price": {
+    "amount": 15,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "2–4 years · an adult joins the child",
+   "bookingMethod": "unavailable",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": [
+    {
+     "weekday": 0,
+     "time": "09:30"
+    }
+   ],
+   "photos": 2,
+   "verify": [
+    "Tagline written for the app (no tagline on the page)."
+   ]
+  },
+  {
+   "name": "Pottery Membership Session",
+   "wixSlug": "pottery-membership-session",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/pottery-membership-session",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/pottery-membership-session",
+   "category": "membership",
+   "kids": false,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "note": {
+     "en": "Requires a membership plan",
+     "es": "Requiere un plan de membresía"
+    }
+   },
+   "durationMinutes": null,
+   "durationLabel": "2.5 h per session",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "rescheduleHours": 24,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Pieces take about 7–14 days after drying and firing, depending on the weather. Glazed pieces are $10/kg after the final firing, billed separately.",
+     "es": "Las piezas tardan unos 7–14 días tras secado y quema, según el clima. Las piezas esmaltadas cuestan $10/kg tras la quema final, aparte de la membresía."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": [
+    "Workshops list shows 3 hr; service page says 2.5 hours per session.",
+    "Plan price not published on the service page."
+   ]
+  },
+  {
+   "name": "Glazing Membership Session",
+   "wixSlug": "glazing-membership-session",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/glazing-membership-session",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/glazing-membership-session",
+   "category": "membership",
+   "kids": false,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "note": {
+     "en": "Plan of 4 or 8 entries, valid 2 months",
+     "es": "Plan de 4 u 8 entradas, válido 2 meses"
+    }
+   },
+   "durationMinutes": null,
+   "durationLabel": "2.5 h per session",
+   "teachingLanguage": "not stated",
+   "ages": "After completing the Beginners Pottery Course",
+   "bookingMethod": "wix",
+   "policies": {
+    "onlineCutoffHours": 3,
+    "pickup": {
+     "en": "Finished pieces are charged separately at $10 per kg after the final firing.",
+     "es": "Las piezas terminadas se cobran aparte a $10 por kg tras la quema final."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 4,
+   "verify": [
+    "Cancellation section has no terms."
+   ]
+  },
+  {
+   "name": "Private Ceramic Handbuilding",
+   "wixSlug": "private-ceramic-handbuilding",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/private-ceramic-handbuilding",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/private-ceramic-handbuilding",
+   "category": "private",
+   "kids": false,
+   "price": {
+    "amount": 120,
+    "currency": "USD",
+    "from": true
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "rescheduleHours": 48,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 4,
+   "verify": [
+    "Whether 'From $120' is per group or per person is not stated."
+   ]
+  },
+  {
+   "name": "Private Natural Soaps",
+   "wixSlug": "private-natural-soaps",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/private-natural-soaps",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/private-natural-soaps",
+   "category": "private",
+   "kids": false,
+   "price": {
+    "amount": 105,
+    "currency": "USD",
+    "from": true
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "rescheduleHours": 48,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Soaps need a few days to harden before cutting, and about one month of curing before use.",
+     "es": "Los jabones necesitan unos días para endurecer antes de cortarlos y alrededor de un mes de curado antes de usarlos."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Private Candle Crafting",
+   "wixSlug": "private-candle-crafting",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/private-candle-crafting",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/private-candle-crafting",
+   "category": "private",
+   "kids": false,
+   "price": {
+    "amount": 105,
+    "currency": "USD",
+    "from": true
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "rescheduleHours": 48,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Private Macramé Art",
+   "wixSlug": "private-macramé-art",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/private-macramé-art",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/private-macramé-art",
+   "category": "private",
+   "kids": false,
+   "price": {
+    "amount": 105,
+    "currency": "USD",
+    "from": true
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "rescheduleHours": 48,
+    "lateCancelFeePercent": 100
+   },
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Private Botanic Kids",
+   "wixSlug": "private-botanic-kids",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/private-botanic-kids",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/private-botanic-kids",
+   "category": "private",
+   "kids": true,
+   "price": {
+    "amount": 105,
+    "currency": "USD",
+    "from": true
+   },
+   "durationMinutes": 60,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": {
+    "rescheduleHours": 48,
+    "lateCancelFeePercent": 100,
+    "pickup": {
+     "en": "Clay pieces need to dry before kiln firing. Pieces are usually ready for pickup 7–14 days after the workshop, depending on the weather.",
+     "es": "Las piezas de arcilla deben secarse antes de la quema. Normalmente están listas para recoger entre 7 y 14 días después del taller, según el clima."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Beginners Pottery Course",
+   "wixSlug": "beginners-pottery-course",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/beginners-pottery-course",
+   "bookingUrl": "https://www.terracottavenao.com/booking-calendar/beginners-pottery-course",
+   "category": "courses",
+   "kids": false,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": "3 days · 9am–3pm",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "wix",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 5,
+   "verify": [
+    "Price not shown on the service page.",
+    "Cancellation terms not shown."
+   ]
+  },
+  {
+   "name": "Pottery Course",
+   "wixSlug": "pottery-course",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/pottery-course",
+   "bookingUrl": null,
+   "category": "courses",
+   "kids": false,
+   "price": {
+    "amount": 150,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": "3 classes × 1.5 h",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "whatsapp",
+   "policies": {
+    "pickup": {
+     "en": "Ready for pickup a few days after the final firing.",
+     "es": "Lista para recoger unos días después de la quema final."
+    }
+   },
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Botanic Course",
+   "wixSlug": "botanic-course",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/botanic-course",
+   "bookingUrl": null,
+   "category": "courses",
+   "kids": false,
+   "price": {
+    "amount": 150,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": "3 classes × 1 h",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "whatsapp",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Macramé Course",
+   "wixSlug": "macramé-course-1",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/macramé-course-1",
+   "bookingUrl": null,
+   "category": "courses",
+   "kids": false,
+   "price": {
+    "amount": 150,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": "3 classes × 1.5 h",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "whatsapp",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": []
+  },
+  {
+   "name": "Drawing & Acrylic Painting Course",
+   "wixSlug": "drawing-acrylic-painting-course",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/drawing-acrylic-painting-course",
+   "bookingUrl": null,
+   "category": "courses",
+   "kids": false,
+   "price": {
+    "amount": 150,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": "3 classes × 1.5 h",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "whatsapp",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": [
+    "Listed on Wix as not directly bookable — app routes to WhatsApp; confirm."
+   ]
+  },
+  {
+   "name": "Drawing & Watercolor Painting Course",
+   "wixSlug": "drawing-watercolor-painting-course",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/drawing-watercolor-painting-course",
+   "bookingUrl": null,
+   "category": "courses",
+   "kids": false,
+   "price": {
+    "amount": 150,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": "3 classes × 1.5 h",
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "whatsapp",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 3,
+   "verify": [
+    "Listed on Wix as not directly bookable — app routes to WhatsApp; confirm."
+   ]
+  },
+  {
+   "name": "Art & Surf (1 day)",
+   "wixSlug": "art-surf-1-day",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/art-surf-1-day",
+   "bookingUrl": "https://www.shokogi.com/collections/kids-summer-camp",
+   "category": "artSurf",
+   "kids": false,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "external",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Prices not published; booking happens on shokogi.com.",
+    "1-day page header shows '1 hr'."
+   ]
+  },
+  {
+   "name": "Art & Surf Kids (1 day)",
+   "wixSlug": "art-surf-kids-1-day",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/art-surf-kids-1-day",
+   "bookingUrl": "https://www.shokogi.com/collections/kids-summer-camp",
+   "category": "artSurf",
+   "kids": true,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "external",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Prices not published; booking happens on shokogi.com.",
+    "1-day page header shows '1 hr'."
+   ]
+  },
+  {
+   "name": "Art & Surf (5 days)",
+   "wixSlug": "art-surf-5-days",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/art-surf-5-days",
+   "bookingUrl": "https://www.shokogi.com/collections/kids-summer-camp",
+   "category": "artSurf",
+   "kids": false,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "external",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Prices not published; booking happens on shokogi.com.",
+    "1-day page header shows '1 hr'."
+   ]
+  },
+  {
+   "name": "Art & Surf Kids (5 days)",
+   "wixSlug": "art-surf-kids-5-days",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/art-surf-kids-5-days",
+   "bookingUrl": "https://www.shokogi.com/collections/kids-summer-camp",
+   "category": "artSurf",
+   "kids": true,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "external",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Prices not published; booking happens on shokogi.com.",
+    "1-day page header shows '1 hr'."
+   ]
+  },
+  {
+   "name": "Art & Surf (15 days)",
+   "wixSlug": "art-surf-15-days",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/art-surf-15-days",
+   "bookingUrl": "https://www.shokogi.com/collections/kids-summer-camp",
+   "category": "artSurf",
+   "kids": false,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "external",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Prices not published; booking happens on shokogi.com.",
+    "1-day page header shows '1 hr'."
+   ]
+  },
+  {
+   "name": "Art & Surf Kids (15 days)",
+   "wixSlug": "art-surf-kids-15-days",
+   "serviceUrl": "https://www.terracottavenao.com/service-page/art-surf-kids-15-days",
+   "bookingUrl": "https://www.shokogi.com/collections/kids-summer-camp",
+   "category": "artSurf",
+   "kids": true,
+   "price": {
+    "amount": null,
+    "currency": "USD",
+    "from": false
+   },
+   "durationMinutes": null,
+   "durationLabel": null,
+   "teachingLanguage": "not stated",
+   "ages": "not stated",
+   "bookingMethod": "external",
+   "policies": null,
+   "publishedSchedule": null,
+   "photos": 1,
+   "verify": [
+    "Prices not published; booking happens on shokogi.com.",
+    "1-day page header shows '1 hr'."
+   ]
+  }
+ ],
+ "viewOnly": [
+  {
+   "slug": "basket-weaving",
+   "name": "Basket Weaving",
+   "price": 20,
+   "note": {
+    "en": "Course date of the Macramé course — book the course's first 'Sign-up' class.",
+    "es": "Fecha del curso de macramé: reserva la primera clase 'Sign-up' del curso."
+   }
+  },
+  {
+   "slug": "jewelery-for-kids",
+   "name": "Jewelery for Kids",
+   "price": 15,
+   "note": {
+    "en": "Course date of the Macramé course — book the course's first 'Sign-up' class.",
+    "es": "Fecha del curso de macramé: reserva la primera clase 'Sign-up' del curso."
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "@fontsource/jost/300.css";
+@import "@fontsource/jost/400.css";
+@import "@fontsource/league-spartan/300.css";
+@import "@fontsource/league-spartan/400.css";
+@import "@fontsource/league-spartan/500.css";
+
+/*
+ * Terracotta design tokens — measured from terracottavenao.com (2026-12-18).
+ * See docs/BRAND_GUIDELINES.md for sources and every deviation.
+ */
+@theme {
+  /* Surfaces */
+  --color-sand: #ede6e0;        /* site background (sampled) */
+  --color-sand-deep: #e5dbd3;   /* subtle section band (derived, −4% L) */
+  --color-paper: #f5efea;       /* raised surface (derived, +3% L) */
+  --color-line: #d9cbc1;        /* hairlines */
+  /* Ink */
+  --color-clay: #6e3828;        /* headings + body text (sampled) — 7.5:1 on sand */
+  --color-clay-soft: #865d4e;   /* icons, cart glyph (sampled) — 4.6:1 */
+  --color-muted: #735650;       /* secondary text: site nav grey #a08a82 darkened for AA (5.3:1 on sand, 4.9:1 on sand-deep) */
+  --color-ink: #522c17;         /* logo wordmark (sampled) */
+  /* Logo dots — the brand's own palette */
+  --color-blush: #e1a394;
+  --color-rose: #b06a5e;
+  --color-wine: #6f3533;
+
+  --font-display: "Jost", "Futura", "Century Gothic", system-ui, sans-serif; /* site: Futura Light */
+  --font-body: "League Spartan", "Spartan", system-ui, sans-serif;           /* site: Spartan */
+
+  --radius-soft: 2px;   /* site uses square images/buttons; tiny radius only for touch affordance */
+  --radius-pill: 999px;
+
+  --ease-calm: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root {
+  color-scheme: light;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --nav-h: 64px;
+}
+
+html { -webkit-text-size-adjust: 100%; background: var(--color-sand); }
+body {
+  background: var(--color-sand);
+  color: var(--color-clay);
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, .font-display { font-family: var(--font-display); font-weight: 300; letter-spacing: 0; line-height: 1.15; }
+
+/* Wide-tracked label style, like the website's navigation */
+.eyebrow { font-family: var(--font-body); font-weight: 400; text-transform: none; letter-spacing: 0.12em; font-size: 0.78rem; color: var(--color-muted); }
+
+:focus-visible { outline: 2px solid var(--color-clay); outline-offset: 3px; border-radius: 2px; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+.pb-nav { padding-bottom: calc(var(--nav-h) + var(--safe-bottom) + 16px); }
+.pb-nav-cta { padding-bottom: calc(var(--nav-h) + var(--safe-bottom) + 96px); }
+
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+.skeleton {
+  background: linear-gradient(90deg, var(--color-sand-deep) 25%, var(--color-paper) 50%, var(--color-sand-deep) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.45s var(--ease-calm) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+.snap-x-mandatory { scroll-snap-type: x mandatory; }
+.snap-start { scroll-snap-align: start; }
