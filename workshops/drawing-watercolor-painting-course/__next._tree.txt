@@ -1,0 +1,6 @@
+:HL["/terracotta-app/_next/static/chunks/0xbot6v0gx0tj.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"drawing-watercolor-painting-course","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"workshops","h":262240,"c":"$Q2"}]]
+0:{"b":"Zwy2xFeuMuJsd0Hsy7h2j","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
